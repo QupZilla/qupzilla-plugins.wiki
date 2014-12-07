@@ -1,0 +1,1 @@
+Welcome to the Access Keys Navigation Plugin for QupZilla!
