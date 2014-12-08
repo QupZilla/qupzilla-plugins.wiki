@@ -1,7 +1,7 @@
 ## Description
-This plugin adds the ability to manage tabs and windows in QupZilla.
+This extension adds the ability to manage tabs and windows in QupZilla.
 ## Prerequisites
-The TabManager-Plugin has to be activated as described in the chapter `General Configuration` on the plugins [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki).
+The TabManager-extension has to be activated as described in the chapter `General Configuration` on the extensions [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki).
 ## Configuration
 You will have to choose between two configuration options:
 
@@ -31,7 +31,7 @@ and to perform actions like
 ![tbm3](http://i.imgur.com/Gh8bEXo.png)<br>
 *Image 3: TabManager in action*
 
-The TabManager is a powerful plugin to manage tabs and/ or windows.
+The TabManager is a powerful extension to manage tabs and/ or windows.
 ## Known Issues
 
 * SideBySide doesn't use the last activated window, because MainApplication::getWindow() doesn't return it.<br>
