@@ -1,7 +1,7 @@
 ## Description
-This plugin allows you to open links in video sharing platforms in an external program.
+This extension allows you to open links in video sharing platforms in an external program.
 ## Prerequisites
-The Videoner-Plugin has to be activated as described in the chapter `General Configuration` on the plugins [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki).
+The Videoner-extension has to be activated as described in the chapter `General Configuration` on the extensions [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki).
 ## Configuration
 In order to complete the configuration you will have to walk through the tabs of the dialog (please see the images below) and modify the settings according to your demands.
 
@@ -20,4 +20,4 @@ After completion of these steps right-clicking on an embedded video on a video s
 ![yt1](http://i.imgur.com/vgtKUCJ.png)<br>
 *Image 4: Videoner, Context menu*
 
-Clicking `Videonize!` will open the selected video in the external application you have configured. This plugin is very useful, if you have problems with playing videos due to QtWebkit issues.
+Clicking `Videonize!` will open the selected video in the external application you have configured. This extension is very useful, if you have problems with playing videos due to QtWebkit issues.
