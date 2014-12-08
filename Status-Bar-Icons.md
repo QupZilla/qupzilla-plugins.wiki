@@ -1,15 +1,15 @@
 ## Description
-This plugin adds additional icons and a zoom widget to statusbar.
+This extension adds additional icons and a zoom widget to statusbar.
 ## Prerequisites
-The StatusBarIcons-Plugin has to be activated as described in the chapter `General Configuration` on the plugins [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki).
+The StatusBarIcons-extension has to be activated as described in the chapter `General Configuration` on the extensions [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki).
 ## Configuration
 You will be able to select the icons and widgets, that should be added to the statusbar:
 
 ![sbi1](http://i.imgur.com/npqzhRG.png)<br>
-*Image 1: Configuration parameters of the StatusBarIcon-Plugin*
+*Image 1: Configuration parameters of the StatusBarIcon-extension*
 
 ## Usage
-If the StatusBarIcon-plugin is configured as described in the chapter `Configuration` the selected icons are added to the statusbar:
+If the StatusBarIcon-extension is configured as described in the chapter `Configuration` the selected icons are added to the statusbar:
 
 ![sbi2](http://i.imgur.com/4Nx1Gvk.png)<br>
 *Image 2: Icons added to the statusbar*
