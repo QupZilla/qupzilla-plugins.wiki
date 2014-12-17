@@ -32,12 +32,7 @@ and to perform actions like
 *Image 3: TabManager in action*
 
 The TabManager is a powerful extension to manage tabs and/ or windows.
-## Known Issues
-
-* SideBySide doesn't use the last activated window, because MainApplication::getWindow() doesn't return it.<br>
-* TabManager doesn't detect changing in pinned tabs, because there is not a related signal in QupZilla code.
 
 ## TODOs
 
-* Modifying `refresh` algorithm for updating changed items and not all items.<br>
-* Fixing `Known Issues`
+* Modifying `refresh` algorithm for updating changed items and not all items.
