@@ -21,3 +21,22 @@ After completion of these steps right-clicking on an embedded video on a video s
 *Image 4: Videoner, Context menu*
 
 Clicking `Videonize!` will open the selected video in the external application you have configured. This extension is very useful, if you have problems with playing videos due to QtWebkit issues.
+
+## Example
+Visit Youtube.com and enter "QupZilla" in the searchbar. QupZilla will display the search results, each of them contains media content.
+
+
+![yt2](http://i.imgur.com/LIizrVf.png)<br>
+*Image 5: Videoner, Example on Youtube.com*
+
+Now, instead of doing a left-mouse-click on the content to be selected, please do a right-mouse-click and the context menu will offer the entry `Videonize!`:
+
+
+![yt3](http://i.imgur.com/t3SCUpJ.png)<br>
+*Image 6: Videoner, Context menu*
+
+
+After clicking on `Videonize!` the media content will be opened with the application, that has been defined in the configuration:
+
+![yt4](http://i.imgur.com/GSnNxKt.png)<br>
+*Image 6: Videoner, media content opened in an external application*
