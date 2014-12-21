@@ -20,4 +20,12 @@ After completion of these steps the FlashCookieManager-extension will take care 
 ![conf5](http://i.imgur.com/4Q6PRa5.png)<br>
 *Image 4: FlashCookieManager in the statusbar*
 
-The FlashCookieManager-extension will help you to achieve more privacy on your computer.
+The FlashCookieManager-extension will help you to achieve more privacy on your computer. It will inform you, when new flash cookies are detected:
+
+![conf6](http://i.imgur.com/PYvpzsf.png)<br>
+*Image 5: FlashCookieManager alert*
+
+After clicking on `View` you will be able to see more details about this flash cookie and, of course, you will be able to remove it.
+
+![conf7](http://i.imgur.com/EpCK6l3.png)<br>
+*Image 6: Cookie details*
