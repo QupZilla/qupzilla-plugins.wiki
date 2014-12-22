@@ -5,14 +5,10 @@ The Videoner-extension has to be activated as described in the chapter `General 
 ## Configuration
 In order to complete the configuration you will have to walk through the tabs of the dialog (please see the images below) and modify the settings according to your demands.
 
-![conf2](http://i.imgur.com/mFcz2aD.png)<br>
-*Image 1: Videoner Settings, General* 
-
-![conf3](http://i.imgur.com/KT773lE.png)<br>
-*Image 2: Videoner Settings, YouTube*
-
-![conf4](http://i.imgur.com/CZ6WpKW.png)<br>
-*Image 3: Videoner Settings, Media Elements*
+| | | |
+| -----------------------------------------| -----------------------------------------| -----------------------------------------|
+| ![conf2](http://i.imgur.com/mFcz2aD.png) | ![conf3](http://i.imgur.com/KT773lE.png) | ![conf4](http://i.imgur.com/CZ6WpKW.png) |
+| *Image 1: Settings, General*    | *Image 2: Settings, YouTube*    | *Image 3: Settings, Media Elements*|
 
 ## Usage
 After completion of these steps right-clicking on an embedded video on a video sharing platform will add the `Videonize!` menu entry to the context menu:
