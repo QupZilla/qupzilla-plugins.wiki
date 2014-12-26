@@ -33,6 +33,28 @@ and to perform actions like
 
 The TabManager is a powerful extension to manage tabs and/ or windows.
 
+## Example
+You have been surfing the internet for quite a while and many tabs are open in QupZilla as you can see in the next image.
+
+![tbm4](http://i.imgur.com/0XIvldS.png)<br>
+*Image 4: Many tabs opened*
+
+It is quite confusing to retrieve a specific tab. In this case the TabManager-extension supports you to keep a clear head. The following images show all options of sorting tabs in the TabManager.
+
+**TabManager cleans up!**
+
+| | | |
+| -----------------------------------------| -----------------------------------------| -----------------------------------------|
+|![tbm5](http://i.imgur.com/NKxmnX7.png)|![tbm6](http://i.imgur.com/0omsTQ3.png)|![tbm7](http://i.imgur.com/OxO82H3.png)|
+|*Image 5: Sort by domain*|*Image 6: Sort by host* |*Image 7: Sort by window* |
+
+Now, if you found the tab you have been looking for just double-click it and the TabManager will display it.
+
+TabManager even lets you detach/ close a tab or group of tabs. Just select them as shown and click detach/ close checked tabs. 
+
+![tbm8](http://i.imgur.com/DHpgTJX.png)<br>
+*Image 8: Detach/ close tabs*
+
 ## TODOs
 
 * Modifying `refresh` algorithm for updating changed items and not all items.
