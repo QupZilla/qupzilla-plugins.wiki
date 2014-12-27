@@ -36,3 +36,17 @@ After clicking on `Videonize!` the media content will be opened with the applica
 
 ![yt4](http://i.imgur.com/GSnNxKt.png)<br>
 *Image 6: Videoner, media content opened in an external application*
+
+**Example with youtube-dl script and SMPlayer**
+
+*Note: Instructions are for Unix-like systems*
+
+Paste this
+
+```
+#!/bin/sh
+smplayer -close-at-end `youtube-dl -g --max-quality standard --prefer-free-formats --no-check-certificate $1`
+```
+
+in a text file and name it, for example, `qzvideonerviewer`. Save it, make it executable (`chmod +x ./qzvideonerviewer`), and enter its path to Videoner under `General` tab. (You can also move it to /usr/bin, and only type `qzvideonerviewer` into executable input in Videoner.)
+YouTube-dl currently doesn't support hulu.com.
