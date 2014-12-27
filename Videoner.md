@@ -41,6 +41,8 @@ After clicking on `Videonize!` the media content will be opened with the applica
 
 *Note: Instructions are for Unix-like systems*
 
+Note: You can get youtube-dl from [here](http://rg3.github.io/youtube-dl/)
+
 Paste this
 
 ```
@@ -48,5 +50,6 @@ Paste this
 smplayer -close-at-end `youtube-dl -g --max-quality standard --prefer-free-formats --no-check-certificate $1`
 ```
 
-in a text file and name it, for example, `qzvideonerviewer`. Save it, make it executable (`chmod +x ./qzvideonerviewer`), and enter its path to Videoner under `General` tab. (You can also move it to /usr/bin, and only type `qzvideonerviewer` into executable input in Videoner.)
-YouTube-dl currently doesn't support hulu.com.
+in a text file and name it, for example, `qzvideonerviewer`. Save it, make it executable (`chmod +x ./qzvideonerviewer`), and enter its path to Videoner under `General` tab. (You can also move it to /usr/bin, and only type `qzvideonerviewer` into executable input in Videoner.) Then check "vimeo", "livleak", "metacafe", "dailymotion" and "break". YouTube-dl [currently doesn't support](https://github.com/rg3/youtube-dl/issues/1629) hulu.com.
+
+*Note: You can use Videoner for YouTube directly with SMPlayer, so make sure you check "Use custom external application" under the YouTube tab and enter `smplayer` in "Executable" input field.*
