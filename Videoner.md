@@ -41,7 +41,7 @@ After clicking on `Videonize!` the media content will be opened with the applica
 
 *Note: Instructions are for Unix-like systems*
 
-Note: You can get youtube-dl from [here](http://rg3.github.io/youtube-dl/)
+You can get youtube-dl from [here](http://rg3.github.io/youtube-dl/).
 
 Paste this
 
