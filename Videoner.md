@@ -15,7 +15,7 @@ smplayer -close-at-end `youtube-dl -g --max-quality standard --prefer-free-forma
 ```
 
 <br>
-into a text file and save it as `qzvideonerviewer` in `$HOME\bin`, which should be in your path *(Hint: You can check this by invoking `~>echo $PATH`.)*. At last make it executable (`chmod +x ./qzvideonerviewer`).
+into a text file and save it as `qzvideonerview` in `$HOME\bin`, which should be in your path *(Hint: You can check this by invoking `~>echo $PATH`.)*. At last make it executable (`chmod +x ./qzvideonerview`).
 
 
 On the next images you will find a tested and working configuration:
