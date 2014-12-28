@@ -3,12 +3,36 @@ This extension allows you to open links in video sharing platforms in an externa
 ## Prerequisites
 The Videoner-extension has to be activated as described in the chapter `General Configuration` on the extensions [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki).
 ## Configuration
-In order to complete the configuration you will have to walk through the tabs of the dialog (please see the images below) and modify the settings according to your demands.
+
+*Please note: The following instructions are applicable for Unix-like systems only.*
+
+To setup the Videoner-extension properly, you will to install [SMPlayer](http://smplayer.sourceforge.net/) and [youtube-dl](http://rg3.github.io/youtube-dl/). Both applications are available in the official repositories of the major distributions.
+After that please paste this
+
+```
+#!/bin/sh
+smplayer -close-at-end `youtube-dl -g --max-quality standard --prefer-free-formats --no-check-certificate $1`
+```
+
+<br>
+into a text file and save it as `qzvideonerviewer` in `$HOME\bin`, which should be in your path *(Hint: You can check this by invoking `~>echo $PATH`.)*. At last make it executable (`chmod +x ./qzvideonerviewer`).
+
+
+On the next images you will find a tested and working configuration:
 
 | | | |
 | -----------------------------------------| -----------------------------------------| -----------------------------------------|
-| ![conf2](http://i.imgur.com/mFcz2aD.png) | ![conf3](http://i.imgur.com/KT773lE.png) | ![conf4](http://i.imgur.com/CZ6WpKW.png) |
+| ![conf2](http://i.imgur.com/lxdQdEQ.png) | ![conf3](http://i.imgur.com/CMIzNCz.png) | ![conf4](http://i.imgur.com/Rcvcvwc.png) |
 | *Image 1: Settings, General*    | *Image 2: Settings, YouTube*    | *Image 3: Settings, Media Elements*|
+
+**Notes:**
+* You can use Videoner for YouTube directly with SMPlayer<br>
+* YouTube-dl [does currently not support](https://github.com/rg3/youtube-dl/issues/1629) hulu.com.<br>
+* DailyMotion is able to block requests from non browser applications. If this is the case, SMPlayer will display this error message:<br>
+`Error detected`<br>
+`Unfortunately this video can't be played.`<br>
+`The server returned '403: Forbidden'`
+* Videoner only enables the menu item `Viedeonize!`and passes the URL of a page to an external media-player. All other capabilities like for example viewing videos from a page using just its URL or the required muxers/ demuxers must be provided by the external media-player. As written above we recommend using SMPlayer.
 
 ## Usage
 After completion of these steps right-clicking on an embedded video on a video sharing platform will add the `Videonize!` menu entry to the context menu:
@@ -36,20 +60,3 @@ After clicking on `Videonize!` the media content will be opened with the applica
 
 ![yt4](http://i.imgur.com/GSnNxKt.png)<br>
 *Image 6: Videoner, media content opened in an external application*
-
-**Example with youtube-dl script and SMPlayer**
-
-*Note: Instructions are for Unix-like systems*
-
-You can get youtube-dl from [here](http://rg3.github.io/youtube-dl/).
-
-Paste this
-
-```
-#!/bin/sh
-smplayer -close-at-end `youtube-dl -g --max-quality standard --prefer-free-formats --no-check-certificate $1`
-```
-
-in a text file and name it, for example, `qzvideonerviewer`. Save it, make it executable (`chmod +x ./qzvideonerviewer`), and enter its path to Videoner under `General` tab. (You can also move it to /usr/bin, and only type `qzvideonerviewer` into executable input in Videoner.) Then check "vimeo", "livleak", "metacafe", "dailymotion" and "break". YouTube-dl [currently doesn't support](https://github.com/rg3/youtube-dl/issues/1629) hulu.com.
-
-*Note: You can use Videoner for YouTube directly with SMPlayer, so make sure you check "Use custom external application" under the YouTube tab and enter `smplayer` in "Executable" input field.*
