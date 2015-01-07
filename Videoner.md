@@ -1,7 +1,10 @@
 ## Description
-This extension allows you to open links in video sharing platforms in an external program.
+This extension allows you to open links in video sharing platforms in an external application.
 ## Prerequisites
-The Videoner-extension has to be activated as described in the chapter `General Configuration` on the extensions [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki). In addition you will to install [SMPlayer](http://smplayer.sourceforge.net/) and [youtube-dl](http://rg3.github.io/youtube-dl/). Both applications are available in the official repositories of the most major distributions.
+The Videoner-extension has to be activated as described in the chapter `General Configuration` on the extensions [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki). In addition you will have to install [SMPlayer](http://smplayer.sourceforge.net/) and [youtube-dl](http://rg3.github.io/youtube-dl/). Both applications are available in the official repositories of the most major distributions.
+
+*Please note: The Videoner-extension is not included in the QupZilla-tarballs as well as in the packages of Linux distributions and Windows. If you want to make use of it, you are kindly asked to compile it for yourself as described in the [BUILDING-instructions](https://github.com/QupZilla/qupzilla-plugins#building).*
+
 ## Configuration
 
 *Please note: The following instructions are applicable for Unix-like systems only.*
@@ -25,9 +28,9 @@ On the next images you will find a tested and working configuration:
 | *Image 1: Settings, General*    | *Image 2: Settings, YouTube*    | *Image 3: Settings, Media Elements*|
 
 **Notes:**
-* You can use Videoner for YouTube directly with SMPlayer<br>
+* You can use Videoner for YouTube directly with SMPlayer (see *Image 2*)<br>
 * YouTube-dl [does currently not support](https://github.com/rg3/youtube-dl/issues/1629) hulu.com.<br>
-* DailyMotion is able to block requests from non browser applications. If this is the case, SMPlayer you will not be able view media contents from this web-page. This error message will be displayed:<br>
+* DailyMotion is able to block requests from non-browser applications. If this is the case, you will not be able to view media contents. The following error message will be displayed:<br>
 `Error detected`<br>
 `Unfortunately this video can't be played.`<br>
 `The server returned '403: Forbidden'`
