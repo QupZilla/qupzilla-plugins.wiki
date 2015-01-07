@@ -1,13 +1,12 @@
 ## Description
 This extension allows you to open links in video sharing platforms in an external program.
 ## Prerequisites
-The Videoner-extension has to be activated as described in the chapter `General Configuration` on the extensions [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki).
+The Videoner-extension has to be activated as described in the chapter `General Configuration` on the extensions [homepage](https://github.com/QupZilla/qupzilla-plugins/wiki). In addition you will to install [SMPlayer](http://smplayer.sourceforge.net/) and [youtube-dl](http://rg3.github.io/youtube-dl/). Both applications are available in the official repositories of the most major distributions.
 ## Configuration
 
 *Please note: The following instructions are applicable for Unix-like systems only.*
 
-To setup the Videoner-extension properly, you will to install [SMPlayer](http://smplayer.sourceforge.net/) and [youtube-dl](http://rg3.github.io/youtube-dl/). Both applications are available in the official repositories of the major distributions.
-After that please paste this
+Please paste this
 
 ```
 #!/bin/sh
@@ -28,11 +27,11 @@ On the next images you will find a tested and working configuration:
 **Notes:**
 * You can use Videoner for YouTube directly with SMPlayer<br>
 * YouTube-dl [does currently not support](https://github.com/rg3/youtube-dl/issues/1629) hulu.com.<br>
-* DailyMotion is able to block requests from non browser applications. If this is the case, SMPlayer will display this error message:<br>
+* DailyMotion is able to block requests from non browser applications. If this is the case, SMPlayer you will not be able view media contents from this web-page. This error message will be displayed:<br>
 `Error detected`<br>
 `Unfortunately this video can't be played.`<br>
 `The server returned '403: Forbidden'`
-* Videoner only enables the menu item `Viedeonize!`and passes the URL of a page to an external media-player. All other capabilities like for example viewing videos from a page using just its URL or the required muxers/ demuxers must be provided by the external media-player. As written above we recommend using SMPlayer.
+* Videoner only enables the menu item `Videonize!`and passes the URL of a page to an external media-player. All other capabilities like for example viewing videos from a page using just its URL or the required muxers/ demuxers must be provided by the external media-player. As written above we recommend using SMPlayer.
 
 ## Usage
 After completion of these steps right-clicking on an embedded video on a video sharing platform will add the `Videonize!` menu entry to the context menu:
