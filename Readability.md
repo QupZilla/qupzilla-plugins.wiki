@@ -5,7 +5,7 @@ The Readability plugin has to be activated as described in the chapter `General 
 ## Configuration
 There are no configuration options for this extension.
 ## Usage
-To display readability view the user must on loaded page open a context menu by left mouse button and select the Readability button.
+To display readability view the user must on loaded page open a context menu by right mouse button and select the Readability button.
 ![Context menu](http://i.imgur.com/ZcYTZGf.png)<br>
 ![Readability view](http://i.imgur.com/SnQNfQl.png)<br>
 
