@@ -5,9 +5,10 @@ The Readability plugin has to be activated as described in the chapter `General 
 ## Configuration
 There are no configuration options for this extension.
 ## Usage
+To display readability view the user must on loaded page open a context menu by left mouse button and select the Readability button.
+![Context menu](http://i.imgur.com/ZcYTZGf.png)<br>
+![Readability view](http://i.imgur.com/SnQNfQl.png)<br>
 
+In readability view is possible to modify style of font (serif or sans-serif), font size and background colour. End of reading mode is possible by pressing the button above settings.
+![Readability settings](http://i.imgur.com/0v8I8pj.png)<br>
 
-When the middle mouse button is clicked, a symbol will appear on the web-pages and you will be able to use the autoscroll-function.
-
-![as2](http://i.imgur.com/raLSh39.png)<br>
-*Image 2: Auto-scrolling with the middle mouse button clicked*
