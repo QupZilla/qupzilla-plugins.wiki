@@ -13,7 +13,7 @@ Please paste this
 
 ```
 #!/bin/sh
-smplayer -close-at-end `youtube-dl -g --max-quality standard --prefer-free-formats --no-check-certificate $1`
+smplayer -close-at-end `youtube-dl -g --prefer-free-formats --no-check-certificate $1`
 ```
 
 <br>
